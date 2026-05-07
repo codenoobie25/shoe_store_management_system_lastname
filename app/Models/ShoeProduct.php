@@ -21,4 +21,9 @@ class ShoeProduct extends Model
         'stock_quantity' => 'integer',
         'price' => 'decimal:2',
     ];
+
+    public function orderItems()
+    {
+        return $this->hasMany(OrderItem::class);
+    }
 }
